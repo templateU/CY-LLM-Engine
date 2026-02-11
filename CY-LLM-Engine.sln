@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "CY-LLM-Engine", "CY-LLM-Engine.pyproj", "{338E007C-EF7A-438C-AE6F-803EDF5C30D5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{338E007C-EF7A-438C-AE6F-803EDF5C30D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{338E007C-EF7A-438C-AE6F-803EDF5C30D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {70B6AF5B-6FBE-42DB-B840-A6BD94AB1D3A}
+	EndGlobalSection
+EndGlobal
